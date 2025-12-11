@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Merry Christmas!</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+   
+</head>
+
+<body>
+
+ <!-- Este script redirige a la página de carga si no viene de ella -->
+    <script>
+        // Solo redirigir si no venimos de la página de carga
+        if (!sessionStorage.getItem('loadedFromLoadingPage')) {
+            sessionStorage.setItem('loadedFromLoadingPage', 'true');
+            window.location.href = 'loading.html';
+        } else {
+            // Limpiar para futuras visitas
+            sessionStorage.removeItem('loadedFromLoadingPage');
+        }
+    </script>
+
+
+
+
+    <!-- Contenedor principal -->
+    <div class="contenedor">
+        <!-- Fondo animado con cielo -->
+        <img class="cielo" alt="Cielo navideño" src="fondo.png">
+        
+        <!-- Avión animado -->
+    <!--  <img class="avion" alt="Avión navideño" src="avion1.jpg"> -->  
+        
+        <!-- Copos de nieve -->
+        <div class="snowflakes"></div>
+        
+        <!-- Árbol de Navidad -->
+        <div class="christmas-tree">
+            <div class="tree">
+                <div class="lights"></div>
+                <div class="baubles">
+                    <div class="bauble red"></div>
+                    <div class="bauble blue"></div>
+                    <div class="bauble yellow"></div>
+                    <div class="bauble green"></div>
+                </div>
+                <div class="star"></div>
+            </div>
+        </div>
+        
+        <!-- Mensaje principal -->
+        <div class="message-container">
+            <h1 class="greeting">Merry Christmas!</h1>
+            <p class="wishes">Wishing you a holiday season filled with joy, peace, and happiness. 
+            May all your dreams come true in the New Year!
+              Of students at level A2 in English
+        </p>
+            <button class="santa-btn" id="santaBtn">
+                <i class="fas fa-sleigh"></i> Send a wish to Santa!
+            </button>
+            <p class="santa-message" id="santaMessage"></p>
+        </div>
+        
+        <!-- Regalos animados -->
+        <div class="gifts">
+            <div class="gift red-gift">
+                <div class="ribbon"></div>
+            </div>
+            <div class="gift green-gift">
+                <div class="ribbon"></div>
+            </div>
+            <div class="gift blue-gift">
+                <div class="ribbon"></div>
+            </div>
+        </div>
+        
+        <!-- Área de conteo regresivo -->
+        <div class="countdown">
+            <h3>Christmas Countdown</h3>
+            <div class="countdown-numbers">
+                <div class="countdown-item">
+                    <span id="days">00</span>
+                    <p>Days</p>
+                </div>
+                <div class="countdown-item">
+                    <span id="hours">00</span>
+                    <p>Hours</p>
+                </div>
+                <div class="countdown-item">
+                    <span id="minutes">00</span>
+                    <p>Minutes</p>
+                </div>
+                <div class="countdown-item">
+                    <span id="seconds">00</span>
+                    <p>Seconds</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer con enlace a LinkedIn -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-text">Created with <i class="fas fa-heart heart"></i> for the Christmas Season</p>
+            <a href="https://www.linkedin.com/in/daniel-guerrero-navas-707bb6193" target="_blank" class="linkedin-link">
+                <i class="fab fa-linkedin"></i> Connect with me on LinkedIn
+            </a>
+            <p class="copyright">© 2025 Christmas Greetings. All rights reserved. Daniel Guerrero</p>
+        </div>
+    </footer>
+    
+    <!-- Efectos de sonido (silenciados por defecto) -->
+    <audio id="sleighSound" src="https://assets.mixkit.co/sfx/preview/mixkit-sleigh-bells-1001.mp3" preload="auto"></audio>
+    <audio id="christmasSound" src="https://assets.mixkit.co/music/preview/mixkit-christmas-is-here-329.mp3" preload="auto" loop></audio>
+    
+    <!--  
+    <button class="music-btn" id="musicBtn">
+        <i class="fas fa-music"></i>
+    </button>
+    -->
+    <script src="index.js"></script>
+
+    
+</body>
+</html>

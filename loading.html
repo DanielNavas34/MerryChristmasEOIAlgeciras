@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading Christmas Greetings</title>
+    <link rel="stylesheet" href="loading.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="loading-container">
+        <!-- Fondo similar al principal -->
+        <div class="loading-background"></div>
+        
+        <!-- Contenido de carga -->
+        <div class="loading-content">
+            <!-- Logo/icono navideño -->
+            <div class="loading-icon">
+                <div class="christmas-tree-loading">
+                    <div class="tree-loading">
+                        <div class="star-loading"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Texto de carga -->
+            <h1 class="loading-title">
+                <span class="christmas-text">Christmas</span>
+                <span class="eoi-text">EOI Algeciras</span>
+            </h1>
+            
+            <p class="loading-subtitle">Preparing your magical Christmas experience...</p>
+            
+            <!-- Barra de progreso -->
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar">
+                    <div class="progress-fill"></div>
+                    <div class="progress-text" id="progressText">0%</div>
+                </div>
+                <div class="progress-labels">
+                    <span>Loading...</span>
+                    <span id="loadingStatus">Initializing</span>
+                </div>
+            </div>
+            
+            <!-- Mensajes divertidos de carga -->
+            <div class="loading-messages">
+                <p id="loadingMessage">Warming up the fireplace...</p>
+            </div>
+            
+            <!-- Animación de copos de nieve -->
+            <div class="loading-snowflakes"></div>
+            
+            <!-- Contador regresivo de carga -->
+            <div class="loading-counter">
+                <span id="timeCounter">3</span> seconds
+            </div>
+        </div>
+        
+        <!-- Enlace de crédito -->
+        <div class="loading-footer">
+            <p>Christmas Greetings from EOI Algeciras</p>
+        </div>
+    </div>
+    
+    <script src="loading.js"></script>
+</body>
+</html>
